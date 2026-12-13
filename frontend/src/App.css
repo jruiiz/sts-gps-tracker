@@ -213,5 +213,28 @@ button:hover {
   &::after {
     right: 0;
     border-right-color: var(--border);
+    body,
+#root,
+main,
+header,
+section,
+div[class*="bg-"],
+div[class*="card"],
+div[class*="panel"] {
+  background-color: #2b303a !important;
+  border-color: #454d59 !important;
+}
+
+button,
+button[type="submit"] {
+  background-color: #16a34a !important;
+  border-color: #15803d !important;
+  color: #ffffff !important;
+}
+
+button:hover,
+button[type="submit"]:hover {
+  background-color: #15803d !important;
+}
   }
 }
