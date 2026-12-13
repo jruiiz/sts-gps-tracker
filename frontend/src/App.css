@@ -1,14 +1,46 @@
+:root {
+  --bg-gray: #1f2937;
+  --accent: #10b981;
+  --accent-hover: #059669;
+  --accent-bg: rgba(16, 185, 129, 0.15);
+  --accent-border: rgba(16, 185, 129, 0.5);
+  --border: #374151;
+  --text-h: #f9fafb;
+  --social-bg: #10b981;
+  --shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+}
+
+body,
+#root {
+  background-color: var(--bg-gray) !important;
+  color: #f3f4f6;
+}
+
+button {
+  background-color: var(--accent) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--accent-hover) !important;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background-color: var(--accent-hover) !important;
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
   border-radius: 5px;
-  color: var(--accent);
-  background: var(--accent-bg);
+  color: #ffffff;
+  background: var(--accent);
   border: 2px solid transparent;
-  transition: border-color 0.3s;
+  transition: border-color 0.3s, background-color 0.3s;
   margin-bottom: 24px;
 
   &:hover {
+    background: var(--accent-hover);
     border-color: var(--accent-border);
   }
   &:focus-visible {
@@ -116,18 +148,19 @@
   }
 
   a {
-    color: var(--text-h);
+    color: #ffffff;
     font-size: 16px;
     border-radius: 6px;
-    background: var(--social-bg);
+    background: var(--accent);
     display: flex;
     padding: 6px 12px;
     align-items: center;
     gap: 8px;
     text-decoration: none;
-    transition: box-shadow 0.3s;
+    transition: box-shadow 0.3s, background-color 0.3s;
 
     &:hover {
+      background: var(--accent-hover);
       box-shadow: var(--shadow);
     }
     .button-icon {
