@@ -57,7 +57,7 @@ export default function App() {
       const { data } = await axios.get(`${API}/devices`);
       setDevices(data);
     } catch (err) {
-      console.error('Error cargando flota:', err);
+      console.error('Error :', err);
     }
   };
 
@@ -171,7 +171,7 @@ export default function App() {
             );
             loadDevices();
           } catch {
-            setBeaconMsg('Error conectando con el servidor GPS (puerto 4001).');
+            setBeaconMsg('Error conectando con el servidor GPS ');
           }
         },
         (err) => setBeaconMsg(`Error GPS: ${err.message}`),
@@ -235,7 +235,7 @@ export default function App() {
         <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
           <MapPin size={26} color="#10b981" />
           <div>
-            <h1 style={{ margin: 0, fontSize: '20px', color: '#f8fafc' }}>STS GPS Tracker — Monitoreo de Flota en Vivo</h1>
+            <h1 style={{ margin: 0, fontSize: '20px', color: '#f8fafc' }}>STS GPS Tracker </h1>
             <span style={{ fontSize: '12px', color: '#94a3b8' }}>Soluciones Técnicas Shinobi · Rastreo independiente de Laptops y Celulares</span>
           </div>
         </div>
