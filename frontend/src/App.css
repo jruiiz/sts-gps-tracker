@@ -1,32 +1,13 @@
 :root {
-  --bg-gray: #1f2937;
-  --accent: #10b981;
-  --accent-hover: #059669;
-  --accent-bg: rgba(16, 185, 129, 0.15);
-  --accent-border: rgba(16, 185, 129, 0.5);
-  --border: #374151;
+  --bg-gray: #2b303a;
+  --accent: #16a34a;
+  --accent-hover: #15803d;
+  --accent-bg: rgba(22, 163, 74, 0.15);
+  --accent-border: rgba(22, 163, 74, 0.5);
+  --border: #454d59;
   --text-h: #f9fafb;
-  --social-bg: #10b981;
-  --shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
-}
-
-body,
-#root {
-  background-color: var(--bg-gray) !important;
-  color: #f3f4f6;
-}
-
-button {
-  background-color: var(--accent) !important;
-  color: #ffffff !important;
-  border: 1px solid var(--accent-hover) !important;
-  border-radius: 6px;
-  cursor: pointer;
-  transition: background-color 0.2s ease, transform 0.1s ease;
-}
-
-button:hover {
-  background-color: var(--accent-hover) !important;
+  --social-bg: #16a34a;
+  --shadow: 0 4px 12px rgba(22, 163, 74, 0.25);
 }
 
 .counter {
@@ -213,7 +194,10 @@ button:hover {
   &::after {
     right: 0;
     border-right-color: var(--border);
-    body,
+  }
+}
+
+body,
 #root,
 main,
 header,
@@ -235,6 +219,4 @@ button[type="submit"] {
 button:hover,
 button[type="submit"]:hover {
   background-color: #15803d !important;
-}
-  }
 }
